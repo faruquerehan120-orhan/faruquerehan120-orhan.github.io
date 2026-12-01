@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kaajtools.in/</loc></url>
-  <url><loc>https://kaajtools.in/gst-invoice.html</loc></url>
-  <url><loc>https://kaajtools.in/about.html</loc></url>
-  <url><loc>https://kaajtools.in/contact.html</loc></url>
-  <url><loc>https://kaajtools.in/pricing.html</loc></url>
-  <url><loc>https://kaajtools.in/terms.html</loc></url>
-  <url><loc>https://kaajtools.in/privacy.html</loc></url>
-  <url><loc>https://kaajtools.in/refund.html</loc></url>
-  <url><loc>https://kaajtools.in/bill-audit-tracker/</loc></url>
-  <url><loc>https://kaajtools.in/gst-bill-maker/</loc></url>
+  <url><loc>https://kaajtools.in/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/gst-invoice.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/guides.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/guide-gst-rates-2026.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/guide-hsn-sac-code.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/guide-cgst-sgst-igst.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/guide-gst-invoice-format.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/guide-invoice-quotation-bill-of-supply.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/guide-print-gst-bill-thermal-printer.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/guide-make-gst-invoice-free.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/about.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/contact.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/pricing.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/terms.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/privacy.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/refund.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/bill-audit-tracker/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kaajtools.in/gst-bill-maker/</loc><lastmod>2026-11-29</lastmod></url>
 </urlset>
